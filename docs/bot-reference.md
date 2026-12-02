@@ -1,6 +1,6 @@
 # MiniOvershields - bot reference
 
-Version 2.2.8. Interface versions: 120105, 120100 (retail), 16001 (Classic Beta 1.60), 50504 (Mists of Pandaria Classic).
+Version 2.2.9. Interface versions: 120107, 120105, 120100 (retail), 16001 (Classic Beta 1.60), 50504 (Mists of Pandaria Classic).
 
 ## What it does
 

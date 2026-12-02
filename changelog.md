@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.9
+
+Updated for patch 12.1.7.
+
 ## 2.2.8
 
 Updated for patch 12.1.5.
